@@ -152,6 +152,12 @@ refLinksErrorLevel = "WARNING"
       target = "content/pilotering/pilot-7"
 
   [[module.imports]]
+    path = "github.com/SAMT-X/samt-bu-pilot-10"
+    [[module.imports.mounts]]
+      source = "content"
+      target = "content/pilotering/pilot-10"
+
+  [[module.imports]]
     path = "github.com/SAMT-X/content-legal"
     [[module.imports.mounts]]
       source = "content"

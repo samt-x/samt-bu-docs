@@ -95,6 +95,7 @@ jobs:
           hent github.com/SAMT-X/samt-bu-pilot-5@latest
           hent github.com/SAMT-X/samt-bu-pilot-6@latest
           hent github.com/SAMT-X/samt-bu-pilot-7@latest
+          hent github.com/SAMT-X/samt-bu-pilot-10@latest
           hent github.com/SAMT-X/samt-bu-market-engagement@latest
           hent github.com/SAMT-X/content-legal@latest
           hent github.com/SAMT-X/samt-bu-governance@latest

@@ -10,6 +10,7 @@ require (
 	github.com/SAMT-X/samt-bu-market-engagement v0.0.0-20260517212721-bd1ecae97cae // indirect
 	github.com/SAMT-X/samt-bu-needs v0.0.0-20261115003019-866e9c0bf8ba // indirect
 	github.com/SAMT-X/samt-bu-pilot-1 v0.0.0-20260728201129-dbe073015dec // indirect
+	github.com/SAMT-X/samt-bu-pilot-10 v0.0.0-20261129191935-6ec3577f662b // indirect
 	github.com/SAMT-X/samt-bu-pilot-2 v0.0.0-20260728201119-3bccb3af5a2e // indirect
 	github.com/SAMT-X/samt-bu-pilot-3 v0.0.0-20260728201131-be08c19b1d10 // indirect
 	github.com/SAMT-X/samt-bu-pilot-4 v0.0.0-20260728201125-a8c15cf66ac2 // indirect

@@ -22,6 +22,8 @@ github.com/SAMT-X/samt-bu-pilot-1 v0.0.0-20260728194440-041e11eb0a45 h1:MR07BE5X
 github.com/SAMT-X/samt-bu-pilot-1 v0.0.0-20260728194440-041e11eb0a45/go.mod h1:7cPGceD7eGhlqdSk4Jq2ZzfC8rv4guziKQjA5m2DcUM=
 github.com/SAMT-X/samt-bu-pilot-1 v0.0.0-20260728201129-dbe073015dec h1:GYKsqbMZ0vtWD5qHkkqu8/ylaAril4bjOmFDLiLlHsY=
 github.com/SAMT-X/samt-bu-pilot-1 v0.0.0-20260728201129-dbe073015dec/go.mod h1:7cPGceD7eGhlqdSk4Jq2ZzfC8rv4guziKQjA5m2DcUM=
+github.com/SAMT-X/samt-bu-pilot-10 v0.0.0-20261129191935-6ec3577f662b h1:eL7SJiJaD0g8K8FnMzwNUMgoygtPJuNbzdE1uetWnLg=
+github.com/SAMT-X/samt-bu-pilot-10 v0.0.0-20261129191935-6ec3577f662b/go.mod h1:YGjB2UzXiQqqp3I8gLsXlZEFzykk4r1lAMuAS050Uso=
 github.com/SAMT-X/samt-bu-pilot-2 v0.0.0-20260429113412-121a30a506c6 h1:xUxmtnbitlADsUofkj2TLqU58qNIq+3vUO5vxObFIWg=
 github.com/SAMT-X/samt-bu-pilot-2 v0.0.0-20260429113412-121a30a506c6/go.mod h1:ktg5lAp6Ahr9q1DpFQuFmlXp547I2rLaoX6OK/DO3ZE=
 github.com/SAMT-X/samt-bu-pilot-2 v0.0.0-20260728194442-fa2f42da1596 h1:kqJ8Uy86y0qn/OkjciIG6/3cDaOYvGU2PHzuZw13epA=
